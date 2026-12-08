@@ -2,12 +2,14 @@
 
 1. Maak 4 verschillende types van variabelen ( /4)
 
-2. Tel van 20 naar 0 (inclusief) en print enkel de negatieve getallen ( /2)
+2. Tel van 20 naar 0 (inclusief) en print enkel de oneven getallen ( /2)
 
 3. Tel alle even getallen met elkaar op uit deze array `[10,9,5,8,4,2,3,6,8]` ( /2)
 
 4. een random getal maak je met onderstaande code. Gebruik een lus en gooi 10 keer.
+
    Tel het aantal keer dat je een oneven getal hebt geworpen.
+
    Als resultaat zie je de hoeveelste worp het is, en de waarde van de worp.
    Op het einde print je het aantal oneven getallen. ( /4)
 
